@@ -1049,3 +1049,25 @@ body::before {
     bottom: 16px;
   }
 }
+
+
+/* Ajuste da seção Para quem é: academias, RH e BP */
+.audience-grid.extended {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.audience-grid.extended article {
+  min-height: 220px;
+}
+
+@media (max-width: 1100px) {
+  .audience-grid.extended {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .audience-grid.extended {
+    grid-template-columns: 1fr;
+  }
+}
